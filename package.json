@@ -1,0 +1,9 @@
+{
+  "name": "designbiz",
+  "version": "1.0.0",
+  "description": "DesignBiz — application de gestion pour designer graphique (clients, projets, devis, finances, objectifs, calendrier).",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 8080 --directory public"
+  }
+}
